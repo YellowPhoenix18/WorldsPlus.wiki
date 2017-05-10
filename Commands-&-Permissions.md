@@ -1,6 +1,6 @@
 # Commands & Permissions
 
-For all Commands: **worldsplus.* **
+For all Commands: _worldsplus.*_
 
 **/wp create <Name> [nether/normal/end/flatland/empty] [plugin:<Plugin>] [id:<Gen-ID>] [seed:<Seed>]** - Creates an specified World (_Permission_: worldsplus.create)
 
